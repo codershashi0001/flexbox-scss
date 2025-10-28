@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  gap: 20px;
+}
+
+.box {
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  flex-grow: 1;
+  transition: all 0.5s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+.box1 {
+  background-image: url(./ironman.jpg);
+}
+
+.box2 {
+  background-image: url(./spiderman.jpg);
+}
+
+.box3 {
+  background-image: url(./thor1.jpg);
+}
+
+.box4 {
+  background-image: url(./joker.jpg);
+}
+
+.box5 {
+  background-image: url(./woolverin.jpg);
+}
+
+.box:hover {
+  flex-grow: 2;
+  cursor: pointer;
+}/*# sourceMappingURL=style.css.map */
